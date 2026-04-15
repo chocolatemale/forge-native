@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "FORGE",
+    "slug": "forge-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "forge",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#06060D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.forge.fitness",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#06060D"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.forge.fitness"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-apple-authentication",
+      "@react-native-google-signin/google-signin",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow FORGE to access your photos for exercise videos.",
+          "cameraPermission": "Allow FORGE to use camera for recording exercises."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow FORGE to access microphone for video recording."
+        }
+      ]
+    ]
+  }
+}
